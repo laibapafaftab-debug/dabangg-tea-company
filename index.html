@@ -72,6 +72,17 @@ footer{text-align:center;font-size:.9rem;opacity:.8;margin-top:28px}
 .bar{left:auto;right:24px;bottom:24px;background:none;padding:0}
 .bar .btn{width:auto;box-shadow:0 6px 18px #0006}
 }
+/* Extra animations */
+@media (prefers-reduced-motion:no-preference){
+.hero img{animation:up .7s ease both,float 3.5s ease-in-out .7s infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.bar .btn:not(.pop){animation:glow 2.2s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 7px #25d36644}}
+.deal{transition:transform .25s,box-shadow .25s}
+.deal:hover{transform:translateY(-5px);box-shadow:0 10px 22px #0004}
+.pic{transition:transform .25s}
+.item:hover .pic{transform:scale(1.15) rotate(-6deg)}
+}
 </style>
 </head>
 <body>
